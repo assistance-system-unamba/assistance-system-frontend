@@ -40,7 +40,7 @@ export default function LoginForm() {
           <div className="absolute left-4 top-1/2 -translate-y-1/2">
             <Mail className="w-5 h-5 text-gray-400 group-focus-within:text-blue-600 transition-colors duration-200" />
           </div>
-          <Input name="username" placeholder="Ingresa tu usuario" className="pl-12" onChange={onChange} value={form.username} autoComplete="username" />
+          <Input autoFocus name="username" placeholder="Ingresa tu usuario" className="pl-12" onChange={onChange} value={form.username} autoComplete="username" />
         </div>
       </div>
 
